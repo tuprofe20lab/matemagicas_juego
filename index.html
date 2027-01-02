@@ -1136,6 +1136,7 @@
         const EXERCISES = {
           square5: [ [15, 15], [35, 35], [65, 65], [85, 85], [95, 95], [105, 105], [115, 115], [125, 125], [205, 205], [305, 305] ],
           multSum10: [ [23, 27], [42, 48], [56, 54], [71, 79], [84, 86], [38, 32], [67, 63], [93, 97], [16, 14], [22, 28] ],
+          multSum10Inv: [[32, 72], [48, 68], [19, 99], [57, 57], [24, 84], [36, 76], [41, 61], [29, 89], [50, 50], [23, 83]],
           mult99: [ [23, 99], [45, 99], [67, 99], [82, 99], [14, 99], [58, 99], [76, 99], [91, 99], [34, 99], [51, 99] ],
           mult999: [ [125, 999], [342, 999], [567, 999], [891, 999], [234, 999], [456, 999], [789, 999], [612, 999], [987, 999], [111, 999] ],
           mult11: [ [25, 11], [75, 11], [43, 11], [58, 11], [89, 11], [245, 11], [475, 11], [458, 11], [784, 11], [999, 11] ],
@@ -1150,6 +1151,7 @@
         const PRACTICE_EXERCISES = {
           square5: [ [55, 55], [75, 75], [135, 135], [145, 145], [155, 155], [215, 215], [225, 225], [315, 315], [405, 405], [505, 505] ],
           multSum10: [ [34, 36], [52, 58], [61, 69], [83, 87], [24, 26], [47, 43], [72, 78], [94, 96], [15, 15], [11, 19] ],
+          multSum10Inv: [[13, 93], [45, 65], [27, 87], [38, 78], [52, 52], [16, 96], [40, 60], [31, 71], [44, 64], [59, 59]],
           mult99: [ [18, 99], [37, 99], [54, 99], [65, 99], [88, 99], [21, 99], [42, 99], [73, 99], [95, 99], [12, 99] ],
           mult999: [ [147, 999], [258, 999], [369, 999], [471, 999], [852, 999], [963, 999], [741, 999], [819, 999], [523, 999], [684, 999] ],
           mult11: [ [32, 11], [54, 11], [81, 11], [45, 11], [67, 11], [85, 11], [134, 11], [526, 11], [892, 11], [777, 11] ],
@@ -1162,20 +1164,21 @@
         };
 
         // =========================================================================
-        // LOS 11 PODERES (nombres y descripciones TAL CUAL de la portada original)
+        // LOS 12 PODERES (nombres y descripciones TAL CUAL de la portada original)
         // =========================================================================
         const TRICKS = [
           { id: 'square5',    n: 1, title: 'Termina en 5',    desc: 'Cuadrados instantáneos.',     c1: '#ffb800', c2: '#ff5e00', glow: 'rgba(255,160,0,0.65)',  icon: '(n5)^2' },
           { id: 'multSum10',  n: 2, title: 'Gemelos al 10',   desc: 'Decenas = y suma 10.',        c1: '#00e676', c2: '#00b8d4', glow: 'rgba(0,230,180,0.6)',   icon: 'gem' },
-          { id: 'mult99',     n: 3, title: 'Poder x99',       desc: 'Resta 1 y busca el 99.',      c1: '#ff3df2', c2: '#ff1744', glow: 'rgba(255,61,242,0.6)',  icon: 'x99' },
-          { id: 'mult999',    n: 4, title: 'Furia x999',      desc: 'Atajo para 3 cifras.',        c1: '#b14bff', c2: '#6d28d9', glow: 'rgba(177,75,255,0.6)',  icon: 'x999' },
-          { id: 'mult11',     n: 5, title: 'Magia x11',       desc: '¡Abre, suma y cierra!',       c1: '#00c8ff', c2: '#2962ff', glow: 'rgba(0,200,255,0.6)',   icon: 'x11' },
-          { id: 'div9',       n: 6, title: 'División ÷9 · I', desc: 'Cifras que suman 9. Suma 1.', c1: '#00b8d4', c2: '#7c6bff', glow: 'rgba(0,184,212,0.6)', icon: 'd9' },
-          { id: 'div9sum18',  n: 7, title: 'División ÷9 · II', desc: 'Cifras que suman 18. Suma 2.', c1: '#00bfa5', c2: '#0069dc', glow: 'rgba(0,191,165,0.6)', icon: 'd9' },
-          { id: 'div9sum27',  n: 8, title: 'División ÷9 · III', desc: 'Cifras que suman 27. Suma 3.', c1: '#e56700', c2: '#c026d3', glow: 'rgba(255,145,0,0.6)', icon: 'd9' },
-          { id: 'div99',      n: 9, title: 'División ÷99',    desc: 'Bloques de 99. Suma 1.',      c1: '#7c6bff', c2: '#3d5afe', glow: 'rgba(124,107,255,0.6)', icon: 'd99' },
-          { id: 'div999',     n: 10, title: 'División ÷999',   desc: 'Corta a la mitad. Suma 1.',   c1: '#ff5252', c2: '#ff2e93', glow: 'rgba(255,82,82,0.6)',   icon: 'd999' },
-          { id: 'diffSqCons', n: 11, title: 'Salto Cuadrado',  desc: 'Diferencia de cuadrados.',    c1: '#c6ff00', c2: '#00c853', glow: 'rgba(198,255,0,0.55)',  icon: 'dif' }
+          { id: 'multSum10Inv', n: 3, title: 'Gemelos al 10 invertidos', desc: 'Unidades iguales; decenas suman 10.', c1: '#00e5ff', c2: '#a855f7', glow: 'rgba(0,229,255,0.6)', icon: 'gem' },
+          { id: 'mult99',     n: 4, title: 'Poder x99',       desc: 'Resta 1 y busca el 99.',      c1: '#ff3df2', c2: '#ff1744', glow: 'rgba(255,61,242,0.6)',  icon: 'x99' },
+          { id: 'mult999',    n: 5, title: 'Furia x999',      desc: 'Atajo para 3 cifras.',        c1: '#b14bff', c2: '#6d28d9', glow: 'rgba(177,75,255,0.6)',  icon: 'x999' },
+          { id: 'mult11',     n: 6, title: 'Magia x11',       desc: '¡Abre, suma y cierra!',       c1: '#00c8ff', c2: '#2962ff', glow: 'rgba(0,200,255,0.6)',   icon: 'x11' },
+          { id: 'div9',       n: 7, title: 'División ÷9 · I', desc: 'Cifras que suman 9. Suma 1.', c1: '#00b8d4', c2: '#7c6bff', glow: 'rgba(0,184,212,0.6)', icon: 'd9' },
+          { id: 'div9sum18',  n: 8, title: 'División ÷9 · II', desc: 'Cifras que suman 18. Suma 2.', c1: '#00bfa5', c2: '#0069dc', glow: 'rgba(0,191,165,0.6)', icon: 'd9' },
+          { id: 'div9sum27',  n: 9, title: 'División ÷9 · III', desc: 'Cifras que suman 27. Suma 3.', c1: '#e56700', c2: '#c026d3', glow: 'rgba(255,145,0,0.6)', icon: 'd9' },
+          { id: 'div99',      n: 10, title: 'División ÷99',    desc: 'Bloques de 99. Suma 1.',      c1: '#7c6bff', c2: '#3d5afe', glow: 'rgba(124,107,255,0.6)', icon: 'd99' },
+          { id: 'div999',     n: 11, title: 'División ÷999',   desc: 'Corta a la mitad. Suma 1.',   c1: '#ff5252', c2: '#ff2e93', glow: 'rgba(255,82,82,0.6)',   icon: 'd999' },
+          { id: 'diffSqCons', n: 12, title: 'Salto Cuadrado',  desc: 'Diferencia de cuadrados.',    c1: '#c6ff00', c2: '#00c853', glow: 'rgba(198,255,0,0.55)',  icon: 'dif' }
         ];
         const TRICK_BY_ID = Object.fromEntries(TRICKS.map(t => [t.id, t]));
 
@@ -1259,6 +1262,11 @@
             m.t = Math.floor(a / 10); m.t1 = m.t + 1; m.left = m.t * m.t1;
             m.uA = a % 10; m.uB = b % 10; m.rightNum = m.uA * m.uB; m.right = pad(m.rightNum, 2);
             m.maxSteps = 3; m.result = `${m.left}${m.right}`;
+          } else if (mode === 'multSum10Inv') {
+            m.tA = Math.floor(a / 10); m.tB = Math.floor(b / 10); m.uA = a % 10; m.uB = b % 10;
+            if (m.tA + m.tB !== 10 || m.uA !== m.uB) throw new RangeError('Decenas suman 10; unidades iguales');
+            m.left = m.tA * m.tB + m.uA; m.rightNum = m.uA * m.uB; m.right = pad(m.rightNum, 2);
+            m.maxSteps = 3; m.result = String(m.left) + m.right;
           } else if (mode === 'mult99') {
             m.b1 = a - 1; m.b2 = 99 - m.b1; m.b2s = pad(m.b2, 2);
             m.maxSteps = 3; m.result = `${m.b1}${m.b2s}`;
@@ -1300,6 +1308,12 @@
               if (step === 1) return `**Paso 1:** Multiplica a la decena ($${m.t}$) por su número siguiente ($${m.t1}$). ¡Nos da $${m.left}$! 🚀`;
               if (step === 2) return `**Paso 2:** Multiplica las unidades entre ellas ($${m.uA} \\times ${m.uB}$). ¡El resultado es $${m.right}$! 💥`;
               if (step === 3) return `**Paso 3:** ¡Únelos en un solo súper número! $${m.left}$ y $${m.right}$ forman ¡$${m.left}${m.right}$! 😎`;
+              break;
+            case 'multSum10Inv':
+              if (step === 0) return '¡Gemelos al 10 invertidos! Ahora las decenas suman $10$ y las unidades son iguales: ¡al revés del truco anterior!';
+              if (step === 1) return '**Paso 1:** Multiplica las decenas y suma la unidad común: $' + m.tA + ' \\times ' + m.tB + ' + ' + m.uA + ' = ' + m.left + '$.';
+              if (step === 2) return '**Paso 2:** Multiplica las unidades iguales: $' + m.uA + ' \\times ' + m.uB + ' = ' + m.rightNum + '$. Reserva dos cifras para este bloque: $' + m.right + '$.';
+              if (step === 3) return '**Paso 3:** Une ambos bloques: $' + m.left + '$ y $' + m.right + '$. ¡Respuesta: $' + m.result + '$!';
               break;
             case 'mult99':
               if (step === 0) return `¡El poder mágico del 99! 🧙‍♂️ Sigue a las burbujas verdes para descubrir el secreto del $${a}$.`;
@@ -1608,6 +1622,42 @@
               <Op color="#c4b5fd">×</Op>
               <span className="blk">
                 <Tile mk="t2" tone={tensTone} active={step === 1 || step === 0}>{m.t}</Tile>
+                <Tile mk="u2" tone={unitTone} active={step === 2 || step === 0} className="ml-[0.06em]">{m.uB}</Tile>
+              </span>
+              <Op color="#ff3df2" className="animate-pulse">=</Op>
+              {fin ? <FinalBox mk="rf">{m.result}</FinalBox> : (
+                <span className="blk" style={{ gap: '0.1em' }}>
+                  <Slot mk="r1" show={step >= 1} tone="cyan">{m.left}</Slot>
+                  {step >= 2 ? <Tile mk="r2" tone="lime" anim="animate-dropIn">{m.right}</Tile> : step >= 1 ? <Tile mk="r2" tone="ghost" className="border-dashed">▢</Tile> : null}
+                </span>
+              )}
+            </VisualBoard>
+          );
+        };
+
+        // ---- Gemelos al 10 invertidos ----
+        const SceneSum10Inv = ({ m, step, onTap }) => {
+          const fin = step === m.maxSteps;
+          const tap = step < m.maxSteps ? onTap : null;
+          const top = [], bottom = [];
+          if (step === 0) {
+            top.push({ from: ['t1', 't2'], color: '#00e5ff', node: <Cond color="#0091ea">Decenas: <b className="mx-1">{m.tA} + {m.tB} = 10</b></Cond> });
+            bottom.push({ from: ['u1', 'u2'], color: '#c6ff00', node: <Cond color="#3f9d00">Unidades iguales: <b className="mx-1">{m.uA} = {m.uB}</b></Cond> });
+          }
+          if (step === 1) bottom.push({ from: ['t1', 't2', 'u1'], to: 'r1', color: '#00e5ff', node: <Calc color="#0091ea">{m.tA} × {m.tB} + {m.uA} = {m.left}</Calc> });
+          if (step === 2) bottom.push({ from: ['u1', 'u2'], to: 'r2', color: '#c6ff00', node: <Calc color="#3f9d00">{m.uA} × {m.uB} = {m.right}</Calc> });
+          if (fin) bottom.push({ node: <Calc color="#c68400">{m.a} × {m.b} = {m.result}</Calc> });
+          const tensTone = step === 1 ? 'cyan' : step === 0 ? 'cyan' : 'ink';
+          const unitTone = step === 1 ? 'lime' : step === 2 ? 'lime' : step === 0 ? 'lime' : 'ink';
+          return (
+            <VisualBoard dep={'g10inv' + m.a + '-' + m.b + '-' + step} top={top} bottom={bottom} {...tapProps(step, m.maxSteps, onTap)}>
+              <span className="blk">
+                <Tile mk="t1" tone={tensTone} active={step === 1 || step === 0} onTap={step === 0 ? tap : null}>{m.tA}</Tile>
+                <Tile mk="u1" tone={unitTone} active={step === 1 || step === 2 || step === 0} className="ml-[0.06em]">{m.uA}</Tile>
+              </span>
+              <Op color="#c4b5fd">×</Op>
+              <span className="blk">
+                <Tile mk="t2" tone={tensTone} active={step === 1 || step === 0}>{m.tB}</Tile>
                 <Tile mk="u2" tone={unitTone} active={step === 2 || step === 0} className="ml-[0.06em]">{m.uB}</Tile>
               </span>
               <Op color="#ff3df2" className="animate-pulse">=</Op>
@@ -1974,6 +2024,7 @@
           const p = { m, step, onTap };
           if (m.mode === 'square5') return <SceneSquare5 {...p} />;
           if (m.mode === 'multSum10') return <SceneSum10 {...p} />;
+          if (m.mode === 'multSum10Inv') return <SceneSum10Inv {...p} />;
           if (m.mode === 'mult99' || m.mode === 'mult999') return <SceneMult9 {...p} />;
           if (m.mode === 'mult11') return <SceneMult11 {...p} />;
           if (m.mode === 'div9' || m.mode === 'div9sum18' || m.mode === 'div9sum27') return <SceneDivSingle9 {...p} />;
@@ -1994,6 +2045,11 @@
               push('Decena × la siguiente', [`${m.t} \\times ${m.t1} = ${m.left}`]);
               push('Unidades × unidades', [`${m.uA} \\times ${m.uB} = ${m.right}`], `Las unidades suman $${m.uA} + ${m.uB} = 10$`);
               push('Unimos los bloques', [`${m.a} \\times ${m.b} = ${m.left}\\,${m.right} = ${m.result}`]);
+              break;
+            case 'multSum10Inv':
+              push('Multiplicamos las decenas y sumamos la unidad repetida', [m.tA + ' \\times ' + m.tB + ' + ' + m.uA + ' = ' + m.left], 'Las decenas suman 10 y las unidades son iguales.');
+              push('Elevamos la unidad al cuadrado', [m.uA + '^2 = ' + m.rightNum], 'Escribimos el bloque derecho con dos cifras: ' + m.right);
+              push('Unimos los bloques', [m.a + ' \\times ' + m.b + ' = ' + m.left + '\\,' + m.right + ' = ' + m.result]);
               break;
             case 'mult99':
               push('Restamos 1', [`${m.a} - 1 = ${m.b1}`]);
@@ -2049,6 +2105,7 @@
           switch (m.mode) {
             case 'square5': return [`(10a + 5)^2 = 100 \\cdot a(a + 1) + 25`, `(${m.a})^2 = 100 \\cdot ${m.t} \\cdot ${m.t1} + 25 = ${m.left}00 + 25 = ${m.result}`];
             case 'multSum10': return [`(10a + b)(10a + c) = 100 \\cdot a(a + 1) + bc \\quad (b + c = 10)`, `${m.a} \\times ${m.b} = 100 \\cdot ${m.t} \\cdot ${m.t1} + ${m.uA} \\times ${m.uB} = ${m.left}00 + ${m.rightNum} = ${m.result}`];
+            case 'multSum10Inv': return ['(10a+u)(10b+u)=100(ab+u)+u^2\\quad(a+b=10)', m.a + ' \\times ' + m.b + ' = 100(' + m.tA + ' \\cdot ' + m.tB + '+' + m.uA + ')+' + m.rightNum + ' = ' + m.result];
             case 'mult99': return [`n \\times 99 = n \\times 100 - n = (n - 1) \\times 100 + (100 - n)`, `${m.a} \\times 99 = ${m.a * 100} - ${m.a} = ${m.result}`];
             case 'mult999': return [`n \\times 999 = n \\times 1000 - n = (n - 1) \\times 1000 + (1000 - n)`, `${m.a} \\times 999 = ${m.a * 1000} - ${m.a} = ${m.result}`];
             case 'mult11': return [`n \\times 11 = n \\times 10 + n`, `${m.a} \\times 11 = ${m.a * 10} + ${m.a} = ${m.result}`];
@@ -2140,10 +2197,10 @@
         // originales de matesmagicas_1 (10 ejemplos + 10 retos por truco), sin cambiarlos.
         // =========================================================================
         const GP_N = 28, GP_TARGET = 56;
-        // Tiempo por reto según el truco: 15 s los rápidos, 20 s los que piden un paso más de cálculo.
-        const GP_TIME = [20, 15, 15, 20, 15, 15, 20, 20, 15, 15, 15];
-        const gpLimit = (t) => GP_TIME[t] || 15;
-        const GP_PATH = ['start',0,1,2,'plus',3,4,5,6,'stop',7,8,9,10,0,'back',1,2,3,4,'turbo',5,6,7,8,'stop',9,10];
+        // Tiempo de 20 segundos por reto para todos los trucos.
+        const GP_TIME = Array(TRICKS.length).fill(20);
+        const gpLimit = (t) => GP_TIME[t] || 20;
+        const GP_PATH = ['start',0,1,2,'plus',3,4,5,6,'stop',7,8,9,10,11,'back',0,1,2,3,'turbo',4,5,6,7,'stop',8,9];
         const GP_SPECIALS = {
           start: { short: '★', label: 'SALIDA / META', color: '#e7fbff' },
           plus:  { short: '+2', label: 'Impulso', color: '#39ff14' },
@@ -2151,8 +2208,8 @@
           turbo: { short: '+3', label: 'TURBO', color: '#facc15' },
           stop:  { short: 'STOP', label: 'Pierde turno', color: '#ff3b3b' }
         };
-        const GP_TILE_COLORS = ['#facc15', '#39ff14', '#fe0979', '#bf00ff', '#00f2fe', '#00f2fe', '#fe0979', '#ff5e00', '#bf00ff', '#ff5e00', '#39ff14'];
-        const GP_SHORT = ['n5²', '×', '×99', '×999', '×11', '÷9', '÷9', '÷9', '÷99', '÷999', 'a²−b²'];
+        const GP_TILE_COLORS = ['#facc15', '#39ff14', '#58c4ff', '#fe0979', '#bf00ff', '#00f2fe', '#00f2fe', '#fe0979', '#ff5e00', '#bf00ff', '#ff5e00', '#39ff14'];
+        const GP_SHORT = ['n5²', '×', '×↔', '×99', '×999', '×11', '÷9', '÷9', '÷9', '÷99', '÷999', 'a²−b²'];
         const gpGridPos = (i) => { if (i < 10) return [0, i]; if (i < 15) return [i - 9, 9]; if (i < 24) return [5, 23 - i]; return [28 - i, 0]; };
         const GP_POOLS = TRICKS.map(t => EXERCISES[t.id].map(([a, b], i) => ({ id: t.id, a, b, kind: 'ej', n: i + 1 }))
           .concat(PRACTICE_EXERCISES[t.id].map(([a, b], i) => ({ id: t.id, a, b, kind: 'reto', n: i + 1 }))));
@@ -2330,6 +2387,7 @@
         const GP_TIPS = [
           'Multiplica las decenas por su sucesor y coloca 25 al final.',
           'Igual cifra de decenas: multiplícala por su sucesora y las unidades entre sí (suman 10).',
+          'Multiplica las decenas que suman 10 y suma la unidad común; termina con el cuadrado de esa unidad en dos cifras.',
           'Calcula 100n − n; o resta 1 y completa al 99.',
           'Calcula 1000n − n; o resta 1 y completa al 999.',
           'Suma las cifras vecinas y considera las llevadas.',
@@ -2354,7 +2412,7 @@
         const gpWeakText = (p) => {
           const { weak, untested } = gpRecommend(p);
           return weak.length ? 'Reforzar: ' + weak.map(s => TRICKS[s.i].title).join(' · ') + '.' + (untested.length ? ' Practicar también los trucos no evaluados.' : '')
-            : (gpAttempts(p) ? 'Buen desempeño en los retos jugados. ' + (untested.length ? 'Practicar los trucos aún no evaluados.' : 'Continuar practicando para consolidar la rapidez.') : 'Todavía no hay retos evaluados; practicar los 11 trucos.');
+            : (gpAttempts(p) ? 'Buen desempeño en los retos jugados. ' + (untested.length ? 'Practicar los trucos aún no evaluados.' : 'Continuar practicando para consolidar la rapidez.') : 'Todavía no hay retos evaluados; practicar los 12 trucos.');
         };
         const gpPct = (p) => { const a = gpAttempts(p); if (!a) return '—'; const v = Math.round(p.correct * 1000 / a) / 10; return String(v).replace('.', ',') + ' %'; };
 
@@ -2396,7 +2454,7 @@
           tx('Aprende haciendo', 87, 784, 12, true, [1, .85, .2]);
           tx('GRAN PREMIO DEL CÁLCULO MENTAL', 38, 748, 17, true, white);
           tx(isWin ? 'CONSTANCIA DE LOGRO · GANADOR' : 'REPORTE INDIVIDUAL DE PARTICIPACIÓN', 38, 726, 11.5, true, [.5, .92, 1]);
-          tx('11 trucos de cálculo mental · Carrera espacial de dos capitanes', 38, 710, 9.5, false, [.8, .84, .95]);
+          tx('12 trucos de cálculo mental · Carrera espacial de dos capitanes', 38, 710, 9.5, false, [.8, .84, .95]);
 
           // Nombre
           tx(truncate(p.name, 40), 38, 672, 22, true, navy);
@@ -2417,14 +2475,14 @@
           rect(38, 470, 519, 22, dark);
           tx('Truco de cálculo mental', 47, 477, 10, true, white); tx('Aciertos', 318, 477, 9, true, white); tx('Errores', 382, 477, 9, true, white); tx('Tiempo agotado', 440, 477, 9, true, white);
           p.stats.forEach((s, j) => {
-            const y = 452 - j * 18;
-            if (j % 2 === 0) rect(38, y - 5, 519, 18, [.945, .965, .985]);
+            const y = 452 - j * 17;
+            if (j % 2 === 0) rect(38, y - 5, 519, 17, [.945, .965, .985]);
             const tested = s.correct + s.wrong + s.timeout > 0;
             tx((j + 1) + '. ' + TRICKS[j].title, 47, y, 10, false, tested ? dark : gray);
             tx(String(s.correct), 338, y, 10, true, green); tx(String(s.wrong), 398, y, 10, true, pink); tx(String(s.timeout), 470, y, 10, true, gray);
             if (!tested) tx('no evaluado', 505 - 0, y, 7.5, false, gray);
           });
-          const tot = 452 - 11 * 18;
+          const tot = 452 - TRICKS.length * 17;
           line(38, tot + 13, 557, tot + 13, [.75, .83, .87]);
           tx('Total', 47, tot, 10, true, navy); tx(String(p.correct), 338, tot, 10, true, green); tx(String(p.wrong), 398, tot, 10, true, pink); tx(String(p.timeout), 470, tot, 10, true, gray);
 
@@ -2532,7 +2590,7 @@
           );
         };
 
-        // Taller: los 11 trucos con sus ejemplos y retos originales
+        // Taller: los 12 trucos con sus ejemplos y retos originales
         const Workshop = ({ onExit, audio }) => {
           const [mode, setMode] = useState(null);
           const [idx, setIdx] = useState(0);
@@ -2541,7 +2599,7 @@
             <div className="relative z-10 h-full gp-scroll px-3 py-3">
               <div className="flex items-center gap-2 mb-3">
                 <button className="gp-tool" onClick={onExit}>‹ Inicio</button>
-                <h2 className="gp-title text-xl sm:text-3xl flex-1 text-center">Taller de los <span className="cy">11 trucos</span></h2>
+                <h2 className="gp-title text-xl sm:text-3xl flex-1 text-center">Taller de los <span className="cy">12 trucos</span></h2>
                 {audio}
               </div>
               <p className="text-center text-cyan-100 font-bold mb-3">Aprende haciendo: elige un truco y descubre su secreto paso a paso.</p>
@@ -2593,8 +2651,8 @@
           const [answer, setAnswer] = useState('');
           const [result, setResult] = useState(null); // {type, delta, q, given}
           const [eventMsg, setEventMsg] = useState(null);
-          const [timeLeft, setTimeLeft] = useState(15);
-          const [timeMax, setTimeMax] = useState(15);
+          const [timeLeft, setTimeLeft] = useState(20);
+          const [timeMax, setTimeMax] = useState(20);
           const [teacher, setTeacher] = useState(false);
           const [musicOn, setMusicOn] = useState(true);
           const [muted, setMuted] = useState(false);
@@ -2686,7 +2744,7 @@
               await new Promise(r => setTimeout(r, 1900)); if (id !== gid.current) return;
               changeTurn(); return;
             }
-            if (entry === 'start') { showQuestion(Math.floor(Math.random() * 11), id); return; }
+            if (entry === 'start') { showQuestion(Math.floor(Math.random() * TRICKS.length), id); return; }
             const d = entry === 'plus' ? 2 : entry === 'back' ? -3 : 3;
             sfx(d < 0 ? 'error' : 'success');
             setEventMsg({ title: (d > 0 ? '⚡ +' : '↶ −') + Math.abs(d) + ' casillas', desc: (d > 0 ? (entry === 'turbo' ? '¡TURBO! Avanzas tres y respondes un reto.' : '¡Impulso! Avanzas dos y respondes un reto.') : 'Retrocedes tres y respondes un reto.'), color: d > 0 ? '#39ff14' : '#fe0979' });
@@ -2694,7 +2752,7 @@
             await new Promise(r => setTimeout(r, 1500)); if (id !== gid.current) return;
             if (await moveBy(d, id)) return;
             const e2 = GP_PATH[playersRef.current[turnRef.current].pos % GP_N];
-            showQuestion(typeof e2 === 'number' ? e2 : Math.floor(Math.random() * 11), id);
+            showQuestion(typeof e2 === 'number' ? e2 : Math.floor(Math.random() * TRICKS.length), id);
           };
 
           const rollDice = async () => {
@@ -2786,7 +2844,7 @@
                   </div>
                   <div className="hidden md:block w-16 lg:w-24 shrink-0 animate-bounce-slow"><ShipIcon color="#ff5e00" flip={true} /></div>
                 </div>
-                <p className="text-violet-100 font-bold mt-3 text-sm sm:text-base mt-2">🚀 Dos capitanes · 🪐 Once planetas-truco · 🌌 Una carrera de dos vueltas por la galaxia</p>
+                <p className="text-violet-100 font-bold mt-3 text-sm sm:text-base mt-2">🚀 Dos capitanes · 🪐 Doce planetas-truco · 🌌 Una carrera de dos vueltas por la galaxia</p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-6 mt-2 sm:mt-3">
                   {[0, 1].map(i => (
                     <div key={i} className="gp-ship-card p-2 sm:p-2.5 flex flex-col items-center gap-2" style={{ '--pc': i === 0 ? '#00f2fe' : '#ff5e00' }}>
@@ -2800,12 +2858,12 @@
                   ))}
                 </div>
                 <div className="flex flex-wrap justify-center gap-2 mt-2 sm:mt-3 text-[11px] sm:text-sm font-black">
-                  {['⏱ 15 o 20 s por reto, según el truco', '🏁 2 vueltas para ganar', '✨ 11 trucos', '✓ Correcto: +100 y repites turno', '✕ Error: −10 y cambia el turno'].map(s => <span key={s} className={'gp-chip font-black ' + (s.startsWith('⏱') ? 't' : '')}>{s}</span>)}
+                  {['⏱ 20 segundos por cada reto', '🏁 2 vueltas para ganar', '✨ 12 trucos', '✓ Correcto: +100 y repites turno', '✕ Error: −10 y cambia el turno'].map(s => <span key={s} className={'gp-chip font-black ' + (s.startsWith('⏱') ? 't' : '')}>{s}</span>)}
                 </div>
                 {err && <p className="text-rose-400 font-black mt-2">{err}</p>}
                 <div className="flex flex-col sm:flex-row gap-3 justify-center mt-3 sm:mt-4">
                   <button className="gp-btn cy text-xl sm:text-3xl px-8 py-3 sm:py-3.5" onClick={startRace}>🚀 ¡Arrancar la carrera! ▸</button>
-                  <button className="gp-btn pk text-lg sm:text-2xl px-6 py-3 sm:py-3.5" onClick={() => { AudioController.init(); sfx('swoosh'); setScreen('workshop'); }}>🪐 Taller de los 11 trucos</button>
+                  <button className="gp-btn pk text-lg sm:text-2xl px-6 py-3 sm:py-3.5" onClick={() => { AudioController.init(); sfx('swoosh'); setScreen('workshop'); }}>🪐 Taller de los 12 trucos</button>
                 </div>
                 <p className="text-slate-400 text-xs sm:text-sm mt-2 font-bold">Prof. Danny Torres · TuProfe20 Lab</p>
               </div>
@@ -3012,7 +3070,7 @@
                   <span className="font-black text-lg sm:text-3xl leading-none">{teacher ? '∞' : timeLeft}</span>
                 </div>
               </div>
-              <div className="flex-1 min-h-0 flex items-center justify-center">
+              <div className="flex-1 min-h-0 flex flex-col items-center justify-center gap-1.5 sm:gap-2">
                 <FitRow dep={q.ex.id + q.ex.a + q.ex.b + answer}>
                   <div data-eq="1" className="eq-line bg-white/95 px-[0.5em] py-[0.2em] rounded-[0.5em] border-[0.08em] border-cyan-300 shadow-[0_0_30px_rgba(0,240,255,0.35)]" style={{ fontSize: 'clamp(1.4rem, 4.2vw, 3.6rem)' }}>
                     <Tex tex={problemTex(q.ex.id, q.ex.a, q.ex.b)} className="m-dark" />
@@ -3020,6 +3078,7 @@
                     <span className="gp-ans px-[0.3em]">{answer || <span className="text-slate-300 animate-pulse">?</span>}</span>
                   </div>
                 </FitRow>
+                <div className="shrink-0 text-center text-[11px] sm:text-base leading-tight font-bold text-cyan-200" data-truco="1">Truco: {t.title}</div>
               </div>
               {keypad}
               <button className="gp-btn gr w-full max-w-[32rem] mx-auto py-1.5 sm:py-2.5 text-base sm:text-2xl" onClick={onSubmit}>Responder</button>
